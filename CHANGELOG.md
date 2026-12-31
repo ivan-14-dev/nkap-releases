@@ -63,6 +63,6 @@ Première version publique.
 - Pas encore de version iPhone.
 - Les notifications sur l'activité des autres membres arrivent environ toutes les 15 minutes.
 
-[1.0.0-beta.1]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.1
-[1.0.0-beta.2]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.2
-[1.0.0-beta.3]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.3
+[1.0.0-beta.1]: https://github.com/ivan-14-dev/nkap-releases/releases/tag/v1.0.0-beta.1
+[1.0.0-beta.2]: https://github.com/ivan-14-dev/nkap-releases/releases/tag/v1.0.0-beta.2
+[1.0.0-beta.3]: https://github.com/ivan-14-dev/nkap-releases/releases/tag/v1.0.0-beta.3

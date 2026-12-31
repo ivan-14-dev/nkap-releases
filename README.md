@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/baysiva/nkap-releases/releases"><img alt="Dernière version" src="https://img.shields.io/github/v/release/baysiva/nkap-releases?include_prereleases&label=version&color=0D2B1F"></a>
+  <a href="https://github.com/ivan-14-dev/nkap-releases/releases"><img alt="Dernière version" src="https://img.shields.io/github/v/release/baysiva/nkap-releases?include_prereleases&label=version&color=0D2B1F"></a>
   <img alt="Android 8.0 et plus" src="https://img.shields.io/badge/Android-8.0%2B-0D2B1F">
   <img alt="Français et anglais" src="https://img.shields.io/badge/langues-FR%20%7C%20EN-0D2B1F">
   <img alt="Statut bêta" src="https://img.shields.io/badge/statut-b%C3%AAta-D97706">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/baysiva/nkap-releases/releases"><b>Télécharger l'APK Android</b></a> ·
+  <a href="https://github.com/ivan-14-dev/nkap-releases/releases"><b>Télécharger l'APK Android</b></a> ·
   <a href="#installation">Installation</a> ·
   <a href="#fonctionnalités">Fonctionnalités</a> ·
   <a href="CHANGELOG.md">Nouveautés</a> ·
@@ -93,7 +93,7 @@
 
 ## Installation
 
-1. Ouvrez la [page des versions](https://github.com/baysiva/nkap-releases/releases) depuis votre téléphone Android.
+1. Ouvrez la [page des versions](https://github.com/ivan-14-dev/nkap-releases/releases) depuis votre téléphone Android.
 2. Téléchargez le fichier `nkap-1.0.0-beta.3.apk`.
 3. Ouvrez-le. Si Android le demande, autorisez votre navigateur à installer des applications (*Paramètres › Applications › Accès spécial › Installer des applications inconnues*).
 4. Touchez **Installer**, puis ouvrez Nkap.
@@ -140,7 +140,7 @@ Une faille de sécurité se signale en privé, jamais dans une issue publique : 
 
 ## Signaler un problème
 
-Ouvrez une [issue](https://github.com/baysiva/nkap-releases/issues) en indiquant le modèle du téléphone, la version d'Android, la version de Nkap (*Paramètres Android › Applications › Nkap*) et les étapes pour reproduire le problème. Une capture d'écran aide beaucoup.
+Ouvrez une [issue](https://github.com/ivan-14-dev/nkap-releases/issues) en indiquant le modèle du téléphone, la version d'Android, la version de Nkap (*Paramètres Android › Applications › Nkap*) et les étapes pour reproduire le problème. Une capture d'écran aide beaucoup.
 
 ---
 
@@ -158,7 +158,7 @@ Ouvrez une [issue](https://github.com/baysiva/nkap-releases/issues) en indiquant
 - **Stay informed** with notifications for due dates, budgets, member activity and the monthly summary, with details hidden or shown on the lock screen.
 - Works **offline**, supports one currency per space, and comes in French and English, in light and dark themes.
 
-**Install**: download `nkap-1.0.0-beta.3.apk` from the [releases page](https://github.com/baysiva/nkap-releases/releases) on your Android phone (Android 8.0 or later). Open it and allow installs from your browser if asked.
+**Install**: download `nkap-1.0.0-beta.3.apk` from the [releases page](https://github.com/ivan-14-dev/nkap-releases/releases) on your Android phone (Android 8.0 or later). Open it and allow installs from your browser if asked.
 
 **Privacy**: without an account, nothing leaves the phone. With a Baysiva account, your spaces are synced to Baysiva's servers for backup and sharing, and only members of a space can see its content.
 

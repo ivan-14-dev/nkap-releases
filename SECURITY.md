@@ -11,7 +11,7 @@ Nous accusons réception sous 3 jours ouvrés et vous tenons informé jusqu'à l
 ## Versions suivies
 
 Seule la dernière version publiée reçoit les correctifs de sécurité. Installez-la depuis la
-[page des versions](https://github.com/baysiva/nkap-releases/releases).
+[page des versions](https://github.com/ivan-14-dev/nkap-releases/releases).
 
 ## Ce que ce dépôt contient
 
